@@ -1,9 +1,26 @@
-# Sensitive values — kabhi commit mat karo
-terraform.tfvars
-*.tfvars
-
-# Terraform state — sensitive data hota hai
+# Terraform state
 *.tfstate
-*.tfstate.backup
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Terraform directories and lock
 .terraform/
 .terraform.lock.hcl
+
+# Sensitive values — kabhi commit mat karo
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
