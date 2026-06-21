@@ -1,0 +1,9 @@
+# Sensitive values — kabhi commit mat karo
+terraform.tfvars
+*.tfvars
+
+# Terraform state — sensitive data hota hai
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
